@@ -8,7 +8,7 @@ Hello! This is a recursion practice project, where I use JavaScript to implement
 ## What I learned
 
 - To first understand my code in a sheet of paper before even touching the IDE
-- Analyze several scenarios with different inputs, to better understand which base cases are needed in order to stop the recursion, and which recursive cases are needed to further divide the task into smaller problems.
+- Analyse several scenarios with different inputs, to better understand which base cases are needed in order to stop the recursion, and which recursive cases are needed to further divide the task into smaller problems.
 - The cons and pros of iterative and recursive approaches to solve problems.
 
 ## Run and Demo

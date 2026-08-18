@@ -1,3 +1,28 @@
+// SOLUTION EXPLAINED
+
+// merge sort works by taking an unsorted array, splitting it in half, sorting each half and then merging those sorted halfs
+
+// for example, if we take as an example mergeSort([2, 1])
+// first, we split the array in half
+// then we make our recursive call, why?
+// because every time we split our array, our function will eventually be called with a single item array, such as [2]
+// since we have no more elements to divide with, it is already considered sorted, so we return it, that's our base case
+// after getting each half sorted, we have two separate sorted arrays, [2] and [1]
+// then we sort them by using a function called sort, which will merge both arrays into one sorted array
+
+// our sort function works by takes in two arrays
+// then it goes through each of the array elements
+// compares if the element we are currently pointing at from the first array is minor than the currently pointed element of the second array
+// if so, it adds the current element from the first array to the sorted array
+// if not, it adds the other element it is being compared to, to the sorted array
+// then, the array from which we pushed our element to the sorted array, moves its current pointed element to the next position, using index positions
+// after iterating through all of the elements from either one of the two given arrays
+// we push the remaining values from the arrays to the sorted array, since they are already considered sorted
+
+// calling sort([2], [1]), will then return [1, 2], following the previous defined steps
+
+// the same steps defined above are done regardless of how big is the given unsorted array
+
 export const mergeSort = function (arr) {
   // base case
   if (arr.length === 1) return arr; // considered sorted
